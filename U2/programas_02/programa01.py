@@ -5,5 +5,13 @@ distintas, utilizando los bucles for y while. Cuando utilices el bucle for puede
 """
 
 # FOR
+# i = 0
 for i in range(11):
     print(i)
+
+print("SEPARADOR------------------------------------------")
+
+j = 0
+while j <= 10:
+    print(j)
+    j = j + 1
